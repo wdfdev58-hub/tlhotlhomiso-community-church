@@ -46,8 +46,9 @@ already-built site, keeping the Super Travel design direction:
   with their real ones — Sunday Main Worship Service 09:00–11:30, Wednesday Bible Study
   18:30–20:00, Friday Prayer & Fellowship 18:30–20:00, with their real one-line descriptions.
 - **Connect** (`#visit`, renamed from "Visit CTA", now a light panel not dark): real email
-  `hello@tlhotlhomiso.church` and "Gather: Every Sunday at 09:00". Secondary CTA now emails
-  the church instead of the old fake `tel:+27000000000` link.
+  `hello@tlhotlhomiso.church`, real phone `081 882 3208` (`tel:+27818823208`, operator-confirmed
+  2026-07-16), and "Gather: Every Sunday at 09:00". CTAs now call/email the church instead of the
+  old fake `tel:+27000000000` link.
 - **Footer:** now a dark maroon-deep panel (matches their real footer), added their real motto
   "Preaching · Serving · Saving".
 - **Logo:** recreated as an inline SVG (circle + anchor-cross mark, matching the browser tab's
@@ -60,11 +61,6 @@ already-built site, keeping the Super Travel design direction:
   section.
 
 ### Still open — do not invent, waiting on the operator
-- **Phone number.** The Lovable screenshot shows `+27 00 000 0000`, which reads as their own
-  placeholder, not a real number — so it was **not** used. (Note: an earlier, since-retracted
-  prompt in this build's history mentioned "081 882 3208" as the church's phone — that has not
-  been applied here either, since it wasn't confirmed against the screenshots. Confirm the real
-  number with the operator before publishing one.)
 - **Physical address.** Not visible in any of the screenshots provided. The map still just
   searches "Kuruman, Northern Cape" generically; the services section says "full address coming
   soon" rather than guessing a street address.
