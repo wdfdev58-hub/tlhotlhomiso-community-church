@@ -51,11 +51,14 @@ already-built site, keeping the Super Travel design direction:
   old fake `tel:+27000000000` link.
 - **Footer:** now a dark maroon-deep panel (matches their real footer), added their real motto
   "Preaching · Serving · Saving".
-- **Logo:** recreated as an inline SVG (circle + anchor-cross mark, matching the browser tab's
-  anchor favicon and the small nav emblem visible in the screenshots) in the church's maroon/gold
-  — used in the nav, hero eyebrow, floating badge, footer, and site favicon. **This is a
-  redrawn approximation from a small screenshot, not their original vector/logo file** — swap in
-  the real logo asset if the operator can provide one.
+- **Logo:** operator sent the real logo file (`WhatsApp Image 2026-07-07 at 13.44.01 (1).jpeg`
+  — cupped hands holding a glowing orb with a cross, maroon on white, "Tlhotlhomiso Community
+  Church" wordmark). Superseded the earlier hand-drawn anchor-cross SVG guess. Saved as
+  `assets/img/logo.jpeg` (full lockup) and `assets/img/logo-mark.png` (icon-only, cropped and
+  squared with ImageMagick for small circular use — nav, hero eyebrow, the floating hero badge,
+  and footer, each in a small rounded chip so it reads on both light and dark sections) and
+  `assets/img/favicon.png` (64×64, browser tab icon). No more logo placeholder anywhere on the
+  site.
 - Left unchanged (not contradicted by the screenshots, kept as WDF-site richness beyond their
   single-page original): "What to expect" cards, the Moments gallery, Ministries grid, Give
   section.
