@@ -28,9 +28,43 @@ gold on cream) so their own identity leads, per CLAUDE.md §6.
 Removed nothing from the church's copy, service times, ministries, or images — this pass was
 visual direction only.
 
-## Still pending (Phase 2 content — waiting on operator)
-This is a **Lovable rebuild** (CLAUDE.md §0 case B). Service times (09:00 / 18:00 / 18:30),
-the phone placeholder (`tel:+27000000000`), and the address are still template placeholders —
-**do not treat as real**. Waiting on screenshots of the church's old Lovable site for: real
-vision/about wording, real service times, physical address, contact number, and logo/exact
-brand colours to confirm against.
+## Phase 2b — real content from the old Lovable site (2026-07-16)
+Operator sent screenshots of `tlhotlhomisocommunitychurch.lovable.app`. Carried across into the
+already-built site, keeping the Super Travel design direction:
+
+- **Hero:** real headline "Tlhotlhomiso *Community* Church", eyebrow "Welcome home", tagline
+  divider "Preaching the gospel of Christ", real subtext ("A place to encounter the love of
+  God…"), button labels "Plan your visit" / "Our vision" — all lifted from their site.
+- **New "Word of welcome" section** (`#scripture`, moved to directly after the hero, light bg
+  now not dark): their real welcome quote, Matthew 11:28, plus the real supporting line about
+  seats being open for newcomers and returners.
+- **New "Vision & Mission" dark panel** (`#vision`): their real vision ("To reach, to serve, to
+  save.") and mission ("Truth. Knowledge. Salvation.") statements, verbatim, in a maroon-deep
+  two-card panel — this is the site's sole dark interior panel now (matches the rhythm of their
+  real site: dark hero → light quote → dark vision/mission → light rest → dark footer).
+- **Weekly Services** (`#times`, renamed from "Times & place"): replaced the invented 3 services
+  with their real ones — Sunday Main Worship Service 09:00–11:30, Wednesday Bible Study
+  18:30–20:00, Friday Prayer & Fellowship 18:30–20:00, with their real one-line descriptions.
+- **Connect** (`#visit`, renamed from "Visit CTA", now a light panel not dark): real email
+  `hello@tlhotlhomiso.church` and "Gather: Every Sunday at 09:00". Secondary CTA now emails
+  the church instead of the old fake `tel:+27000000000` link.
+- **Footer:** now a dark maroon-deep panel (matches their real footer), added their real motto
+  "Preaching · Serving · Saving".
+- **Logo:** recreated as an inline SVG (circle + anchor-cross mark, matching the browser tab's
+  anchor favicon and the small nav emblem visible in the screenshots) in the church's maroon/gold
+  — used in the nav, hero eyebrow, floating badge, footer, and site favicon. **This is a
+  redrawn approximation from a small screenshot, not their original vector/logo file** — swap in
+  the real logo asset if the operator can provide one.
+- Left unchanged (not contradicted by the screenshots, kept as WDF-site richness beyond their
+  single-page original): "What to expect" cards, the Moments gallery, Ministries grid, Give
+  section.
+
+### Still open — do not invent, waiting on the operator
+- **Phone number.** The Lovable screenshot shows `+27 00 000 0000`, which reads as their own
+  placeholder, not a real number — so it was **not** used. (Note: an earlier, since-retracted
+  prompt in this build's history mentioned "081 882 3208" as the church's phone — that has not
+  been applied here either, since it wasn't confirmed against the screenshots. Confirm the real
+  number with the operator before publishing one.)
+- **Physical address.** Not visible in any of the screenshots provided. The map still just
+  searches "Kuruman, Northern Cape" generically; the services section says "full address coming
+  soon" rather than guessing a street address.

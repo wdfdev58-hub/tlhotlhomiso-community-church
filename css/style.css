@@ -77,12 +77,9 @@ body { overflow-x: hidden; }
 .card-title { margin-top: .6rem; font-size: 1.4rem; font-weight: 700; color: var(--ink); }
 .card-body { margin-top: .75rem; color: rgba(34,16,18,0.65); line-height: 1.6; }
 
-/* ---- service list ---- */
-.svc { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.5rem .25rem; transition: padding-left .35s, background .35s; }
-.svc:hover { padding-left: 1rem; background: rgba(110,20,35,0.05); }
-.svc-name { font-size: 1.35rem; font-weight: 700; color: var(--ink); }
-.svc-sub { margin-top: .2rem; font-size: .85rem; color: rgba(34,16,18,0.5); }
-.svc-time { font-family: '"League Spartan"', sans-serif; font-weight: 900; font-size: 2rem; letter-spacing: .04em; color: var(--maroon); }
+/* ---- weekly service cards ---- */
+.svc-day { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .25em; color: var(--maroon); }
+.svc-time-inline { margin-top: .3rem; font-family: '"League Spartan"', sans-serif; font-weight: 900; font-size: 1.4rem; color: var(--maroon); }
 
 /* ---- ministries grid ---- */
 .min { padding: 2.5rem 1.75rem; background: var(--parchment); transition: background .4s; }
@@ -92,7 +89,7 @@ body { overflow-x: hidden; }
 .min-body { margin-top: .6rem; font-size: .92rem; color: rgba(34,16,18,0.6); line-height: 1.55; }
 
 .footlink { transition: color .3s; }
-.footlink:hover { color: var(--maroon); }
+.footlink:hover { color: var(--gold); }
 
 /* ---- floating badge (signature element) ---- */
 .badge-spin { animation: badge-spin 26s linear infinite; }
